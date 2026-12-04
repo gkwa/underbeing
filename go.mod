@@ -1,11 +1,11 @@
 module github.com/taylormonacelli/underbeing
 
-go 1.26.7
+go 1.27
 
 toolchain go1.27.4
 
 require (
-	github.com/cli/go-gh/v2 v2.17.0
+	github.com/cli/go-gh/v2 v2.17.1
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/magefile/mage v1.17.2
 	github.com/taylormonacelli/goldbug v0.0.6
@@ -33,7 +33,7 @@ require (
 	github.com/kevinburke/ssh_config v1.2.0 // indirect
 	github.com/klauspost/cpuid/v2 v2.3.0 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
-	github.com/mattn/go-runewidth v0.0.24 // indirect
+	github.com/mattn/go-runewidth v0.0.31 // indirect
 	github.com/pjbgf/sha1cd v0.8.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/sergi/go-diff v1.3.2-0.20230802210424-5b0b94c5c0d3 // indirect
